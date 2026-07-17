@@ -1,5 +1,5 @@
 {
-  "name": "tailor-shop/api",
+  "name": "tailor-shop/api", 
   "type": "project",
   "description": "Laravel REST API for a custom tailoring business website.",
   "require": {
@@ -8,6 +8,7 @@
     "laravel/sanctum": "^4.0",
     "barryvdh/laravel-dompdf": "^3.0"
   },
+  
   "require-dev": {
     "fakerphp/faker": "^1.23",
     "laravel/pint": "^1.13",
